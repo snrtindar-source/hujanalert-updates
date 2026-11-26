@@ -1,9 +1,9 @@
 {
-  "version": "1.1.69",
-  "buildCode": 81,
-  "apk": "https://snrtindar-source.github.io/hujanalert-updates/hujanalert-v1.1.69.apk",
-  "zip": "https://snrtindar-source.github.io/hujanalert-updates/hujanalert-v1.1.69.zip",
-  "sha256": "0ff4244bd57a9617",
-  "notes": "Ikon cuaca berbeda per kondisi (cerah=matahari, hujan=awan+titik air, petir=kilat, kabut=garis).",
+  "version": "1.1.70",
+  "buildCode": 82,
+  "apk": "https://snrtindar-source.github.io/hujanalert-updates/hujanalert-v1.1.70.apk",
+  "zip": "https://snrtindar-source.github.io/hujanalert-updates/hujanalert-v1.1.70.zip",
+  "sha256": "96d653cdacfd48b1",
+  "notes": "Deteksi lokasi jauh lebih cepat — memakai FusedLocation getCurrentLocation (best-effort) seperti Islamic Digital Center, bukan stream GPS yang lambat.",
   "minBuild": 1
 }
