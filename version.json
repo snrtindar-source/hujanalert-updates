@@ -1,9 +1,11 @@
 {
-  "version": "1.1.70",
-  "buildCode": 82,
-  "apk": "https://snrtindar-source.github.io/hujanalert-updates/hujanalert-v1.1.70.apk",
-  "zip": "https://snrtindar-source.github.io/hujanalert-updates/hujanalert-v1.1.70.zip",
-  "sha256": "96d653cdacfd48b1",
-  "notes": "Deteksi lokasi jauh lebih cepat — memakai FusedLocation getCurrentLocation (best-effort) seperti Islamic Digital Center, bukan stream GPS yang lambat.",
+  "version": "1.1.71",
+  "build": 83,
+  "buildCode": 83,
+  "url": "https://snrtindar-source.github.io/hujanalert-updates/hujanalert-v1.1.71.apk",
+  "apk": "https://snrtindar-source.github.io/hujanalert-updates/hujanalert-v1.1.71.apk",
+  "zip": "https://snrtindar-source.github.io/hujanalert-updates/hujanalert-v1.1.71.zip",
+  "sha256": "cd8e5dcbd970bb538e8a1cd4ae293fed5412d649998e0b7273f4b92138a302ad",
+  "notes": "Perbaikan data pasang surut — parse metadata BMKG baru (ID string+number), dedup stasiun, prioritaskan ID yang berfungsi di endpoint data.",
   "minBuild": 1
 }
