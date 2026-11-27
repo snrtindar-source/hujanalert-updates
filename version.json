@@ -1,11 +1,11 @@
 {
-  "version": "1.1.71",
-  "build": 83,
-  "buildCode": 83,
-  "url": "https://snrtindar-source.github.io/hujanalert-updates/hujanalert-v1.1.71.apk",
-  "apk": "https://snrtindar-source.github.io/hujanalert-updates/hujanalert-v1.1.71.apk",
-  "zip": "https://snrtindar-source.github.io/hujanalert-updates/hujanalert-v1.1.71.zip",
-  "sha256": "cd8e5dcbd970bb538e8a1cd4ae293fed5412d649998e0b7273f4b92138a302ad",
-  "notes": "Perbaikan data pasang surut — parse metadata BMKG baru (ID string+number), dedup stasiun, prioritaskan ID yang berfungsi di endpoint data.",
+  "version": "1.1.72",
+  "build": 84,
+  "buildCode": 84,
+  "url": "https://snrtindar-source.github.io/hujanalert-updates/hujanalert-v1.1.72.apk",
+  "apk": "https://snrtindar-source.github.io/hujanalert-updates/hujanalert-v1.1.72.apk",
+  "zip": "https://snrtindar-source.github.io/hujanalert-updates/hujanalert-v1.1.72.zip",
+  "sha256": "43576cc88d69a39722b24d05393d5045cae90046d0cd9a3bbba9299f0628e9a3",
+  "notes": "Deteksi lokasi otomatis lebih cepat — geocoding on-device Google + Nominatim + Photon dijalankan paralel (race), bukan berurutan. Persis pola Islamic Digital Center.",
   "minBuild": 1
 }
